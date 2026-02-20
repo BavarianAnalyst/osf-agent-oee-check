@@ -1,0 +1,5 @@
+name: OEE Quick Check
+description: Fetches latest OEE data and provides a brief analysis
+icon: "\U0001F4CA"
+entry: src/main.ts
+timeout: 60
